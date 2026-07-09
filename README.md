@@ -72,15 +72,6 @@ pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 | `sklearn.metrics.classification_report` | Reports precision, recall, and F1-score per class — critical here because the target is imbalanced |
 | `sklearn.metrics.confusion_matrix` / `ConfusionMatrixDisplay` | Shows the breakdown of true/false positives/negatives for each model |
 
-## 5. Output examples
-
-- **Class balance bar chart**: shows the dataset is imbalanced — 1335 "Not Accepted" vs. 157 "Accepted" candidates (~89% / ~11%).
-- **Histograms** of `Age` and `DailyRate`, and a count plot of `Education` levels.
-- **Grouped count plots** of each categorical feature vs. the target.
-- **Correlation heatmap** of the encoded/scaled features against the target.
-- **Confusion matrix plots** (3 side-by-side, one per model).
-- **Bar chart** comparing train vs. test accuracy across the three models (also saved as `model_comparison.png`).
-- **Example predictions table**: predictions of all 3 models on 3 example candidates.
 
 ## 6. Results
 
