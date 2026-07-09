@@ -169,11 +169,3 @@ potentially accepted candidate (maximize recall) even at the cost of more manual
 review, **Naive Bayes** would be the preferred alternative since it catches 30 out
 of 31 true "Accepted" cases.
 
-## 8. Notes / Limitations
-
-- The dataset is imbalanced (~11% positive class), so accuracy alone is not fully
-  informative — this is why precision/recall/F1 and the confusion matrix are
-  reported for all models.
-- `KNN`'s default `k=5` was used; further tuning (e.g., grid search over `k`,
-  distance metrics, or class-weighting/resampling strategies such as SMOTE) could
-  likely improve minority-class recall further and is a natural next step.
