@@ -1,2 +1,2 @@
-# Heart-Disease-Prediction
-By using regression models or KNN method analyze datasets of patient information and generate prediction.
+# Pre-Interview Assessment 
+Create AI powered evaluation system to evaluate candidates based on a range of factors, including skills, aptitude, personality, and cultural fit.
