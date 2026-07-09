@@ -73,7 +73,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 | `sklearn.metrics.confusion_matrix` / `ConfusionMatrixDisplay` | Shows the breakdown of true/false positives/negatives for each model |
 
 
-## 6. Results
+## 5. Results
 
 ### Accuracy (`model.score()`)
 
@@ -132,7 +132,7 @@ Accepted" (`0`) for all three examples, which is expected since "Accepted" is a
 rare class (~11% of the data) and none of the hand-picked examples happened to
 resemble the (rare) accepted profile closely enough to cross the decision boundary.
 
-## 7. Why KNN was chosen
+## 6. Why KNN was chosen
 
 All three models were evaluated with the same preprocessing (ordinal encoding +
 standard scaling) and the same 80/20 stratified train/test split so the comparison
