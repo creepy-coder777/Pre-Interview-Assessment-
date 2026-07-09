@@ -3,9 +3,7 @@
 ## 1. Introduction
 
 Companies increasingly use AI-powered screening tools to decide which candidates
-should move forward to an interview. This project builds and compares three
-classic machine-learning classifiers that predict whether a candidate will be
-**accepted for the interview** based on simple demographic and employment data:
+should move forward to an interview. The project's goal is to predict whether a candidate will be **accepted for the interview** based on simple demographic and employment data:
 
 - `Age`
 - `BusinessTravel` (Travel_Rarely / Travel_Frequently / Non-Travel)
