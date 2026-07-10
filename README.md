@@ -151,8 +151,7 @@ is fair.
   fewest false positives (2) among all three models.
 
 **Conclusion:** Given that overall accuracy and precision on the rare class both
-matter for a recruiter (you don't want to flood recruiters with false "Accepted"
-flags), **KNN (k=5)** was selected as the best-performing model for this dataset,
+matter for a recruiter **KNN (k=5)** was selected as the best-performing model for this dataset,
 with a **test accuracy of 92.98%**. If the priority instead were to *never miss* a
 potentially accepted candidate (maximize recall) even at the cost of more manual
 review, **Naive Bayes** would be the preferred alternative since it catches 30 out
