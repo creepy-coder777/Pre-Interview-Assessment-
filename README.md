@@ -6,18 +6,15 @@ Companies increasingly use AI-powered screening tools to decide which candidates
 should move forward to an interview. The project's goal is to predict whether a candidate will be **accepted for the interview** based on simple demographic and employment data:
 
 - `Age`
-- `BusinessTravel` (Travel_Rarely / Travel_Frequently / Non-Travel)
-- `Education` (1–5 ordinal level)
-- `MaritalStatus` (Single / Married / Divorced)
-- `OverTime` (Yes / No)
+- `BusinessTravel`
+- `Education`
+- `MaritalStatus` 
+- `OverTime` 
 - `EmployeeNumber`
 - `DailyRate`
 - `Gender`
 
 Target column: **`accepted for the interview`** (`True` / `False`).
-
-The full pipeline — loading, preprocessing, visualization, training, and
-evaluation — lives in **`Pre_Interview_Assessment.ipynb`**.
 
 ## 2. Getting started
 
