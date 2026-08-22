@@ -3,23 +3,18 @@
 ## 1. Introduction
 
 Companies increasingly use AI-powered screening tools to decide which candidates
-should move forward to an interview. This project builds and compares three
-classic machine-learning classifiers that predict whether a candidate will be
-**accepted for the interview** based on simple demographic and employment data:
+should move forward to an interview. The project's goal is to predict whether a candidate will be **accepted for the interview** based on simple demographic and employment data:
 
 - `Age`
-- `BusinessTravel` (Travel_Rarely / Travel_Frequently / Non-Travel)
-- `Education` (1–5 ordinal level)
-- `MaritalStatus` (Single / Married / Divorced)
-- `OverTime` (Yes / No)
+- `BusinessTravel`
+- `Education`
+- `MaritalStatus` 
+- `OverTime` 
 - `EmployeeNumber`
 - `DailyRate`
 - `Gender`
 
 Target column: **`accepted for the interview`** (`True` / `False`).
-
-The full pipeline — loading, preprocessing, visualization, training, and
-evaluation — lives in **`Pre_Interview_Assessment.ipynb`**.
 
 ## 2. Getting started
 
@@ -74,17 +69,8 @@ pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 | `sklearn.metrics.classification_report` | Reports precision, recall, and F1-score per class — critical here because the target is imbalanced |
 | `sklearn.metrics.confusion_matrix` / `ConfusionMatrixDisplay` | Shows the breakdown of true/false positives/negatives for each model |
 
-## 5. Output examples
 
-- **Class balance bar chart**: shows the dataset is imbalanced — 1335 "Not Accepted" vs. 157 "Accepted" candidates (~89% / ~11%).
-- **Histograms** of `Age` and `DailyRate`, and a count plot of `Education` levels.
-- **Grouped count plots** of each categorical feature vs. the target.
-- **Correlation heatmap** of the encoded/scaled features against the target.
-- **Confusion matrix plots** (3 side-by-side, one per model).
-- **Bar chart** comparing train vs. test accuracy across the three models (also saved as `model_comparison.png`).
-- **Example predictions table**: predictions of all 3 models on 3 example candidates.
-
-## 6. Results
+## 5. Results
 
 ### Accuracy (`model.score()`)
 
@@ -143,7 +129,7 @@ Accepted" (`0`) for all three examples, which is expected since "Accepted" is a
 rare class (~11% of the data) and none of the hand-picked examples happened to
 resemble the (rare) accepted profile closely enough to cross the decision boundary.
 
-## 7. Why KNN was chosen
+## 6. Why KNN was chosen
 
 All three models were evaluated with the same preprocessing (ordinal encoding +
 standard scaling) and the same 80/20 stratified train/test split so the comparison
@@ -162,8 +148,7 @@ is fair.
   fewest false positives (2) among all three models.
 
 **Conclusion:** Given that overall accuracy and precision on the rare class both
-matter for a recruiter (you don't want to flood recruiters with false "Accepted"
-flags), **KNN (k=5)** was selected as the best-performing model for this dataset,
+matter for a recruiter **KNN (k=5)** was selected as the best-performing model for this dataset,
 with a **test accuracy of 92.98%**. If the priority instead were to *never miss* a
 potentially accepted candidate (maximize recall) even at the cost of more manual
 review, **Naive Bayes** would be the preferred alternative since it catches 30 out
